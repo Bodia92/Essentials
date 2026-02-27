@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Essentials</title>
+
+    <!-- FAVICONS -->
+    <link rel="icon" type="image/x-icon" href="./assets/images/favicon/favicon.ico" />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/favicon/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="96x96" href="./assets/images/favicon/favicon-96x96.png" />
+    <link rel="apple-touch-icon" href="./assets/images/favicon/apple-touch-icon.png" />
+
+  <script type="module" crossorigin src="./assets/js/vendor.min.js"></script>
+  <script type="module" crossorigin src="./assets/js/main.min2.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/css/style.min.css">
+</head>
+<body>
+    <div class="wrapper" id="main">
+        <header class="header" data-anim="fade-up" data-anim-delay="0.3">
+            <div class="header__container">
+                <a class="header__logo" href="#"><img src="./assets/images/logo.svg" alt="Essentials" /></a>
+        
+                <div class="header__menu menu">
+                    <nav class="menu__nav">
+                        <ul>
+                            <li>
+                                <a href="#step">Тарифи</a>
+                            </li>
+                            <li>
+                                <a href="#make">Продукція</a>
+                            </li>
+                            <li>
+                                <a href="#history">Історії</a>
+                            </li>
+                            <li>
+                                <a href="#faq">FAQ</a>
+                            </li>
+                            <li>
+                                <a href="#form-main">Контакти</a>
+                            </li>
+                        </ul>
+                    </nav>
+        
+                    <div class="menu__social social">
+                        <ul class="social__list">
+                            <li class="social__item">
+                                <a href="#" class="social__link" aria-label="Instagram" target="_blank" rel="noopener">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M15 0C17.7614 0 20 2.23858 20 5V15C20 17.7614 17.7614 20 15 20H5C2.23858 20 0 17.7614 0 15V5C0 2.23858 2.23858 0 5 0H15ZM5 2C3.34315 2 2 3.34315 2 5V15C2 16.6569 3.34315 18 5 18H15C16.6569 18 18 16.6569 18 15V5C18 3.34315 16.6569 2 15 2H5ZM10 5C12.7614 5 15 7.23858 15 10C15 12.7614 12.7614 15 10 15C7.23858 15 5 12.7614 5 10C5 7.23858 7.23858 5 10 5ZM10 7C8.34315 7 7 8.34315 7 10C7 11.6569 8.34315 13 10 13C11.6569 13 13 11.6569 13 10C13 8.34315 11.6569 7 10 7ZM15.25 3.5C15.9404 3.5 16.5 4.05964 16.5 4.75C16.5 5.44036 15.9404 6 15.25 6C14.5596 6 14 5.44036 14 4.75C14 4.05964 14.5596 3.5 15.25 3.5Z"
+                                            fill="#101E46" />
+                                    </svg>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+        
+                    <button class="menu__btn btn" type="button" data-popup-target="#launch-brand">
+                        Надіслати запит
+                    </button>
+                </div>
+        
+                <button class="header__burger js-menu-trigger" type="button" aria-label="open menu">
+                    <span></span>
+                </button>
+            </div>
+        </header>
+        <main class="page page--history">
+
+            <section class="history-hero">
+                <div class="history-hero__container">
+                    <div class="history-hero__content">
+                        <div class="history-hero__label">ІСТОРІЯ #1</div>
+                        <h1 class="history-hero__title title">12 трендових відтінків з нуля
+                            за 11 днів</h1>
+                        <div class="history-hero__text">
+                            <p>Індивідуальна розробка колекції для запуску сезону весна–літо 2025</p>
+                        </div>
+                    </div>
+
+                    <ul class="history-hero__list">
+                        <li class="history-hero__item item-history-hero">
+                            <div class="item-history-hero__top">
+                                <div class="item-history-hero__icon">
+                                    <img src="./assets/images/utp/08.svg" alt="utp">
+                                </div>
+                                <h2 class="item-history-hero__title">Виклик</h2>
+                            </div>
+
+                            <div class="item-history-hero__text">
+                                <p>У клієнта була лише ідея і опис на словах, як би він це хотів бачити</p>
+                            </div>
+                        </li>
+                        <li class="history-hero__item item-history-hero">
+                            <div class="item-history-hero__top">
+                                <div class="item-history-hero__icon">
+                                    <img src="./assets/images/utp/09.svg" alt="utp">
+                                </div>
+                                <h2 class="item-history-hero__title">Запит</h2>
+                            </div>
+
+                            <div class="item-history-hero__text">
+                                <p>Клієнт хотів 12 трендових відтінків на сезон “весна-літо 2025”</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- бігаюча стрічка -->
+            <div class="marquee" data-anim="fade-up" data-anim-delay="0.3">
+                <div class="marquee-content " data-marquee data-marquee-space="16" data-marquee-speed="60">
+                    <div class="marquee-img">
+                        <img src="./assets/images/logo.svg" alt="logo">
+                    </div>
+                    <div class="marquee-img">
+                        <img src="./assets/images/logo.svg" alt="logo">
+                    </div>
+                    <div class="marquee-img">
+                        <img src="./assets/images/logo.svg" alt="logo">
+                    </div>
+                    <div class="marquee-img">
+                        <img src="./assets/images/logo.svg" alt="logo">
+                    </div>
+                    <div class="marquee-img">
+                        <img src="./assets/images/logo.svg" alt="logo">
+                    </div>
+                </div>
+            </div>
+
+            <!-- дві колонки  список стрілок-->
+            <section class="section">
+                <div class="section__container">
+                    <div class="section__row revers-row">
+                        <div class="section__col">
+                            <h2 class="section__title title" data-anim="fade-up" data-anim-delay="0.3">Розробка</h2>
+                            <p class="section__text" data-anim="fade-up" data-anim-delay="0.4">Ми не просто змішали
+                                кольори.</p>
+                            <ul class="items-arrow">
+                                <li class="item-arrow" data-anim-stagger="true">
+                                    <div class="item-arrow__icon">
+                                        <svg class="icon">
+                                            <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                                        </svg>
+                                    </div>
+                                    <div class="item-arrow__content text-formatted">
+                                        <p>Ми розшифрували опис клієнта та переклали його на технічну мову</p>
+                                    </div>
+                                </li>
+                                <li class="item-arrow" data-anim-stagger="true">
+                                    <div class="item-arrow__icon">
+                                        <svg class="icon">
+                                            <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                                        </svg>
+                                    </div>
+                                    <div class="item-arrow__content text-formatted">
+                                        <p>Підібрали кольори за системою Pantone та розробили формули для кожного
+                                            відтінку</p>
+                                    </div>
+                                </li>
+                                <li class="item-arrow" data-anim-stagger="true">
+                                    <div class="item-arrow__icon">
+                                        <svg class="icon">
+                                            <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                                        </svg>
+                                    </div>
+                                    <div class="item-arrow__content text-formatted">
+                                        <p>
+                                            Змішали, перевірили і довели кольори до ідеалу у двох критичних станах:
+                                            рідкому (для
+                                            виробництва) та полімеризованому на нігтьовій пластині (для кінцевого
+                                            клієнта)</p>
+                                    </div>
+                                </li>
+
+                                <li class="item-arrow" data-anim-stagger="true">
+                                    <div class="item-arrow__icon">
+                                        <svg class="icon">
+                                            <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                                        </svg>
+                                    </div>
+                                    <div class="item-arrow__content text-formatted">
+                                        <p>Перевірили:</p>
+                                        <ul>
+                                            <li>Зручність нанесення</li>
+                                            <li>Полімеризацію різними лампами</li>
+                                            <li>Відповідність консистенції до вимог</li>
+                                        </ul>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="section__col" data-anim="fade-left" data-anim-delay="0.3">
+                            <img class="section-img" src="./assets/images/test03.jpg" alt="essentials" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- дві колонки -->
+            <section class="section">
+                <div class="section__container">
+                    <div class="section__row">
+                        <div class="section__col">
+                            <h2 class="section__title title" data-anim="fade-up" data-anim-delay="0.3">Тестування та
+                                виробництво</h2>
+                            <p class="section__text" data-anim="fade-up" data-anim-delay="0.4">Ми не просто змішали
+                                кольори.</p>
+                            <ul class="items">
+                                <li class="item" data-anim-stagger="true">
+                                    <div class="item__icon">
+                                        <img src="./assets/images/utp/06.svg" alt="utp">
+                                    </div>
+                                    <div class="item__text">Тестування</div>
+
+                                    <div class="item__description">Клієнт отримав зразки, переконався у якості та
+                                        відповідності своїм очікуванням</div>
+                                </li>
+                                <li class="item">
+                                    <div class="item__icon">
+                                        <img src="./assets/images/utp/07.svg" alt="utp">
+                                    </div>
+                                    <div class="item__text">Виробництво</div>
+                                    <div class="item__description">Клієнт замовив 10 кг кожного відтінку</div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="section__col" data-anim="fade-right" data-anim-delay="0.3">
+                            <img class="section-img" src="./assets/images/test01.jpg" alt="essentials" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Результат у цифрах три колонки(default)-->
+            <section class="section work bg-white">
+                <div class="work__container">
+                    <div class="work__top section-top">
+                        <h2 class="title" data-anim="fade-up" data-anim-delay="0.3">Результат у цифрах</h2>
+
+                    </div>
+                    <ul class="work__list" data-anim-stagger="true">
+                        <li class="work__item item-work">
+                            <div class="item-work__top">
+                                <h3 class="item-work__title">
+                                    Швидкість
+                                </h3>
+                                <div class="item-work__icon">
+                                    <img src="./assets/images/utp01.svg" alt="Потужність">
+                                </div>
+                            </div>
+                            <div class="item-work__content">
+                                <ul>
+                                    <li>Розробка зайняла 4 дні</li>
+                                    <li>Виготовлення готового продукту — 2 дні</li>
+                                    <li>Перевірка партії — 1 день</li>
+                                </ul>
+                                <p>Загальний термін (без тестування клієнтом) — <span>7 робочих днів</span></p>
+                            </div>
+                        </li>
+                        <li class="work__item item-work">
+                            <div class="item-work__top">
+                                <h3 class="item-work__title">
+                                    Обсяг
+                                </h3>
+                                <div class="item-work__icon">
+                                    <img src="./assets/images/utp02.svg" alt="Зручність">
+                                </div>
+                            </div>
+                            <div class="item-work__content">
+                                <ul>
+                                    <li>12 відтінків під індивідуальний запит клієнта</li>
+                                </ul>
+                                <p>Загальний обсяг —
+                                    <span>120 кг або 10 800 одиниць</span> для продажу
+                                </p>
+                            </div>
+                        </li>
+                        <li class="work__item item-work">
+                            <div class="item-work__top">
+                                <h3 class="item-work__title">
+                                    Що отримав клієнт
+                                </h3>
+                                <div class="item-work__icon">
+                                    <img src="./assets/images/utp03.svg" alt="Партнерство">
+                                </div>
+                            </div>
+                            <div class="item-work__content">
+                                <p>Технологічно довершені продукти, які були готові для продажу ще до початку сезону.
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Результат у цифрах дві колонки-->
+            <section class="section work bg-white">
+                <div class="work__container">
+                    <div class="work__top section-top">
+                        <h2 class="title" data-anim="fade-up" data-anim-delay="0.3">Результат у цифрах</h2>
+
+                    </div>
+                    <ul class="work__list" data-anim-stagger="true">
+                        <li class="work__item item-work">
+                            <div class="item-work__top">
+                                <h3 class="item-work__title">
+                                    Швидкість
+                                </h3>
+                                <div class="item-work__icon">
+                                    <img src="./assets/images/utp01.svg" alt="Потужність">
+                                </div>
+                            </div>
+                            <div class="item-work__content">
+                                <ul>
+                                    <li>Попри паралельне завантаження на той час, ми залучили до виробництва всю команду
+                                        та </li>
+                                </ul>
+                                <p>Відтворили асортимент за <span>6 місяців</span></p>
+                            </div>
+                        </li>
+                        <li class="work__item item-work">
+                            <div class="item-work__top">
+                                <h3 class="item-work__title">
+                                    Що отримав клієнт
+                                </h3>
+
+                            </div>
+                            <div class="item-work__content">
+                                <p>
+                                    <span>97%</span> його асортименту було відтворено з гарантією, що колір у першій
+                                    банці буде відповідати кольору у сотій
+
+                                </p>
+                                <p><span>3%</span>, які було складно відтворити через відмінності з новим асортиментом,
+                                    ми замінили на відтінки з нашого виробництва.
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+
+            <!-- бігаюча стрічка -->
+            <div class="marquee" data-anim="fade-up" data-anim-delay="0.3">
+                <div class="marquee-content " data-marquee data-marquee-space="16" data-marquee-speed="60">
+                    <div class="marquee-img">
+                        <img src="./assets/images/logo.svg" alt="logo">
+                    </div>
+                    <div class="marquee-img">
+                        <img src="./assets/images/logo.svg" alt="logo">
+                    </div>
+                    <div class="marquee-img">
+                        <img src="./assets/images/logo.svg" alt="logo">
+                    </div>
+                    <div class="marquee-img">
+                        <img src="./assets/images/logo.svg" alt="logo">
+                    </div>
+                    <div class="marquee-img">
+                        <img src="./assets/images/logo.svg" alt="logo">
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- дві колонки -->
+            <section class="section">
+                <div class="section__container">
+                    <div class="section__row">
+                        <div class="section__col">
+                            <h2 class="section__title title" data-anim="fade-up" data-anim-delay="0.3">Результати
+                                клієнта</h2>
+                            <ul class="items">
+                                <li class="item" data-anim-stagger="true">
+                                    <div class="item__icon">
+                                        <img src="./assets/images/utp/06.svg" alt="utp">
+                                    </div>
+                                    <div class="item__text">Швидка окупність</div>
+
+                                    <div class="item__description">Колекція була розпродана за 2 місяці (по 900 штук
+                                        кожного відтінку)</div>
+                                </li>
+                                <li class="item">
+                                    <div class="item__icon">
+                                        <img src="./assets/images/utp/07.svg" alt="utp">
+                                    </div>
+                                    <div class="item__text">Трендовість на роки вперед</div>
+                                    <div class="item__description">Відтінки, розроблені для сезону-2025, досі
+                                        залишаються актуальними у нових запитах</div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="section__col" data-anim="fade-right" data-anim-delay="0.3">
+                            <img class="section-img" src="./assets/images/test02.jpg" alt="essentials" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- form -->
+            <section class="form" id="form-main">
+                <div class="form__bg" data-anim="fade-up">
+                    <img src="./assets/images/form-bg.jpg" alt="form bg">
+                </div>
+                <div class="form__container">
+                    <div class="form__wrap" data-anim="fade-up" data-anim-delay="0.4">
+                        <h2 class="form__title">Маєте індивідуальний запит?</h2>
+                        <p class="form__text">Напишіть і ми обговоримо його на дзвінку.</p>
+                        <form action="">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <div class="icon-user"></div>
+                                    <input class="form-input" type="text" name="" id="contact-name" required
+                                        placeholder="Ваше імʼя">
+                                </div>
+                                <div class="form-group">
+                                    <div class="icon-phone"></div>
+                                    <input class="form-input" type="text" name="" id="contact-phone" required
+                                        placeholder="Контакт для звʼязку">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="icon-email"></div>
+                                <input class="form-input" type="email" name="" id="contact-email" required
+                                    placeholder="Email">
+                            </div>
+
+                            <div class="form-group">
+                                <textarea class="form-input" name="" id="contact-comment"
+                                    placeholder="Ваш запит"></textarea>
+                            </div>
+
+                            <button class="btn" type="submit">Записатись на дзвінок
+
+                                <svg class="icon">
+                                    <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                                </svg>
+                            </button>
+                        </form>
+                        <div class="form__info">
+                            <svg class="icon">
+                                <use href="./assets/images/sprite.svg#icon-heart"></use>
+                            </svg>
+                            Частину прибутку ми регулярно спрямовуємо на підтримку ЗСУ
+                            та перевірених благодійних фондів
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer" data-anim="fade-up" data-anim-delay="0.3">
+            <div class="footer__container">
+                <a href="#" class="footer__logo"><img src="./assets/images/logo-white.svg" alt="logo" /></a>
+        
+                <div class="footer__row">
+                    <div class="footer__contacts contacts">
+                        <ul class="contacts__list">
+                            <li class="contacts__item">
+                                <a class="contacts__link" href="tel:+380687307262">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M11.7925 14.742L9.25195 12.2057C8.43422 11.3893 8.43422 10.0657 9.25195 9.24935C9.98275 8.51977 10.071 7.36701 9.45987 6.53498L7.37385 3.69514C6.75631 2.85444 5.53346 2.76108 4.79506 3.49826C3.67086 4.62058 2.91814 6.10588 3.00713 7.6906C3.44184 15.4326 9.49836 20.6079 16.3476 20.993C17.9183 21.0813 19.3811 20.3229 20.4935 19.2123C21.2429 18.4642 21.148 17.2252 20.2933 16.5995L17.4726 14.5344C16.6392 13.9242 15.4845 14.0124 14.7537 14.742C13.936 15.5583 12.6102 15.5583 11.7925 14.742Z"
+                                            stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+        
+                                    +380 687307262</a>
+                            </li>
+                            <li class="contacts__item">
+                                <a class="contacts__link" href="mailto:essentials.dp@gmail.com">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M6 8L10.2111 10.1056C11.3373 10.6686 12.6627 10.6686 13.7889 10.1056L18 8M6 19H18C19.6569 19 21 17.6569 21 16V8C21 6.34315 19.6569 5 18 5H6C4.34315 5 3 6.34315 3 8V16C3 17.6569 4.34315 19 6 19Z"
+                                            stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                    essentials.dp@gmail.com</a>
+                            </li>
+                            <li class="contacts__item">
+        
+                                <a class="contacts__link" href="#">
+        
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M5 8.91995C5 12.6683 6.34786 14.6401 11.173 21.5716C11.5706 22.1428 12.4294 22.1428 12.827 21.5716C17.6521 14.6401 19 12.6683 19 8.91995C19 5.09817 15.866 2 12 2C8.13401 2 5 5.09817 5 8.91995Z"
+                                            stroke="white" stroke-width="2" stroke-linejoin="round" />
+                                    </svg>
+        
+                                    м. Дніпро, Україна
+                                </a>
+                            </li>
+        
+                            <li class="contacts__item instagram" target="_blank" rel="noopener">
+                                <a class="contacts__link" href="#">INSTAGRAM</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+        
+                <div class="footer__bottom">
+                    <div class="footer__copyright">© essentials</div>
+                    <a class="footer__link" target="_blank" rel="noopener" href="#">Політика конфіденційності</a>
+                    <a class="footer__link" target="_blank" rel="noopener" href="#">Політика використання Cookie</a>
+                </div>
+            </div>
+        </footer>    </div>
+    <div id="launch-brand" class="popup" aria-hidden="true">
+        <div class="popup__wrapper">
+    
+            <div class="popup__content">
+                <div class="popup__body">
+    
+                    <h2 class="popup__title">
+                        записатись на
+                        Безкоштовну сесію
+                    </h2>
+                    <div class="popup__text">
+                        <p>Ми отримаємо ваш запит і звʼяжемось з вами,щоб детально обговоримо можливу стратегію вашого
+                            запуску</p>
+                    </div>
+                    <form action="">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <div class="icon-user"></div>
+                                <input class="form-input" type="text" name="" id="contact-name" required
+                                    placeholder="Ваше імʼя">
+                            </div>
+                            <div class="form-group">
+                                <div class="icon-phone"></div>
+                                <input class="form-input" type="text" name="" id="contact-phone" required
+                                    placeholder="Контакт для звʼязку">
+                            </div>
+                        </div>
+    
+                        <div class="form-group">
+                            <div class="icon-email"></div>
+                            <input class="form-input" type="email" name="" id="contact-email" required placeholder="Email">
+                        </div>
+    
+                        <div class="form-group">
+                            <textarea class="form-input" name="" id="contact-comment" placeholder="Ваш запит"></textarea>
+                        </div>
+    
+                        <button class="btn" type="submit">Записатись на дзвінок
+    
+                            <svg class="icon">
+                                <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                            </svg>
+                        </button>
+                    </form>
+                    <div class="popup__info">
+                        <svg class="icon">
+                            <use href="./assets/images/sprite.svg#icon-heart"></use>
+                        </svg>
+                        Частину прибутку ми регулярно спрямовуємо на підтримку ЗСУ
+                        та перевірених благодійних фондів
+                    </div>
+                </div>
+            </div>
+            <button class="popup__close close-popup" data-close-popup aria-label="Закрити" type="button"></button>
+    
+        </div>
+    </div>
+    <div id="speed-delivery" class="popup" aria-hidden="true">
+        <div class="popup__wrapper">
+    
+            <div class="popup__content">
+                <div class="popup__body">
+    
+                    <h2 class="popup__title">
+                        записатись на Безкоштовний фінансовий розрахунок
+                    </h2>
+                    <div class="popup__text">
+                        <p>Ми отримаємо ваш запит і звʼяжемось з вами, щоб обговорити деталі та підготувати розрахунок</p>
+                    </div>
+                    <form action="">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <div class="icon-user"></div>
+                                <input class="form-input" type="text" name="" id="contact-name" required
+                                    placeholder="Ваше імʼя">
+                            </div>
+                            <div class="form-group">
+                                <div class="icon-phone"></div>
+                                <input class="form-input" type="text" name="" id="contact-phone" required
+                                    placeholder="Контакт для звʼязку">
+                            </div>
+                        </div>
+    
+                        <div class="form-group">
+                            <div class="icon-email"></div>
+                            <input class="form-input" type="email" name="" id="contact-email" required placeholder="Email">
+                        </div>
+    
+                        <div class="form-group">
+                            <textarea class="form-input" name="" id="contact-comment" placeholder="Ваш запит"></textarea>
+                        </div>
+    
+                        <button class="btn" type="submit">Записатись на дзвінок
+    
+                            <svg class="icon">
+                                <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                            </svg>
+                        </button>
+                    </form>
+                    <div class="popup__info">
+                        <svg class="icon">
+                            <use href="./assets/images/sprite.svg#icon-heart"></use>
+                        </svg>
+                        Частину прибутку ми регулярно спрямовуємо на підтримку ЗСУ
+                        та перевірених благодійних фондів
+                    </div>
+                </div>
+            </div>
+            <button class="popup__close close-popup" data-close-popup aria-label="Закрити" type="button"></button>
+    
+        </div>
+    </div>
+    
+    <div id="form-success" class="popup" aria-hidden="true">
+        <div class="popup__wrapper">
+    
+            <div class="popup__content">
+                <div class="popup__body">
+    
+                    <div class="popup__icon">
+                        <div class="icon"></div>
+                    </div>
+                    <h2 class="popup__title">
+                        Дякуємо!
+                    </h2>
+                    <div class="popup__text">
+                        <p>Ми звʼяжемось з вами протягом 24 годин</p>
+                    </div>
+                    <button class="btn" type="button" data-close-popup>Ок
+                    </button>
+                    <div class="popup__info">
+                        Вікно закриється автоматично
+                    </div>
+                </div>
+            </div>
+            <button class="popup__close close-popup" data-close-popup aria-label="Закрити" type="button"></button>
+    
+        </div>
+    </div></body>
+
+</html>
